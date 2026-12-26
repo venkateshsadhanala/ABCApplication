@@ -17,6 +17,22 @@ public class ABC {
 	private String village;
 	private String street;
 	private String phno;
+	private String center;
+	
+	public String getCenter() {
+		return center;
+	}
+	public void setCenter(String center) {
+		this.center = center;
+	}
+	public String getDoorNo() {
+		return doorNo;
+	}
+	public void setDoorNo(String doorNo) {
+		this.doorNo = doorNo;
+	}
+	private String doorNo;
+	
 	public int getId() {
 		return id;
 	}
